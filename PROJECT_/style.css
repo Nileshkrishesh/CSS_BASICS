@@ -1,0 +1,172 @@
+body{
+    
+    display:flex;
+    justify-content: center;
+    background-color:aqua;
+    text-align: center;
+    background-image:url("marita-kavelashvili-ugnrXk1129g-unsplash.jpg");
+    background-size: cover;
+    color:white;
+}
+.container{
+    width:500px;
+    height:500px;
+    background-color: rgba(3, 3, 27, 0.4);
+    border-color: black;
+    border-radius: 30px;
+    margin-top: 85px;
+    animation-name:Roller;
+    animation-duration: 25s;
+    animation-timing-function: 2s;
+    animation-delay: 0;
+    animation-iteration-count:infinite ;
+    animation-direction:ease;
+}
+@keyframes Roller{
+    from{width:100%;
+    height:100%;
+   
+    
+    
+
+    }
+    to{
+        width:500px;
+    height:500px;
+    
+    
+}
+}
+.container{
+    transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function:ease-in-out;
+    transition-delay: 0s;
+}
+.container:hover{
+    transform: rotate(5deg);
+    
+
+}
+#detail{
+    color: white;
+    padding-top: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    animation-name:Animate;
+    animation-duration: 2s;
+    animation-timing-function: 2s;
+    animation-delay: 1ms;
+    animation-iteration-count: infinite;
+    animation-direction:alternate-reverse;
+}
+@keyframes Animate{
+    from{
+        transition:ratate(0deg);
+        color:azure;
+        
+    }
+    to{
+        transform: rotate(3deg);
+        color:rgb(59, 53, 53);
+    }
+
+}
+#email{
+    width:300px;
+    height:30px;
+    border-radius: 5px;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-delay: 1s;
+    transition-timing-function: ease-in; */
+   
+}
+#email:hover{
+   /* background-color: red; */
+   /* color:black; */
+   font-size: 20px;
+
+}
+a{
+     transition-property: all;
+    transition-duration: 0s;
+    transition-delay: 0;
+    transition-timing-function:steps(1)
+
+}
+a:hover{
+    /* color:black; */
+   font-size: 25px;
+
+}
+
+
+#password{
+    width:300px;
+    height:30px;
+    border-radius: 5px;
+    
+}
+#password:hover{
+   /* background-color: red; */
+   /* color:black; */
+   font-size: 20px;
+}
+#cheak{
+    width:15px;
+    height:40px;
+    
+}
+p{
+    color:white;
+}
+a{
+    color:white;
+    /* text-decoration:none; */
+}
+.account{
+    color:white;
+    background-color: green;
+    width:300px;
+    height:35px;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-top: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underlin;
+
+}
+.logo{
+    width:60px;
+    height:60px;
+    /* margin-left:200px;
+    margin-top:10px; */
+    
+    border-radius: 50%;
+    display: inline-block;
+    
+    background-size: cover;
+}
+
+#facebook{
+     background-image:url("google.svg");
+     color:red;
+
+    
+}
+#linkdin{
+    background-image:url("twitter-logo-icon-vector-29228044.avif" );
+    
+}
+.account:active{
+    background-color: brown;
+}
+.account:hover{
+    font-size: 25px;
+}
+.logo:active{
+    background-size: auto;
+
+}
