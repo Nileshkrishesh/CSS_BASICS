@@ -14,7 +14,7 @@ body {
   display: flex;
   justify-content: center; 
   align-items: center;      
-}
+}//to center the loader in the middle of the page
 
 @keyframes spinAnimate {
     from {
